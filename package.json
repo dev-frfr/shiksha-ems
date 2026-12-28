@@ -1,0 +1,15 @@
+{
+  "name": "shiksha-ems",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shiksha EMS — a Nepal-focused Education Management System MVP (BS calendar, IEMIS-ready, local payments, NEB grading)",
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/seed.js",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "nepali-date-converter": "3.4.2"
+  }
+}

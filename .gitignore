@@ -1,0 +1,4 @@
+node_modules/
+data/*.db*
+.env*
+student-login-email.md
